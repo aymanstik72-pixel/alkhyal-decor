@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>الخيال للديكور</title>
+<meta name="description" content="الخيال للديكور: ديكور داخلي للفلل والمنازل في الإمارات. أسقف وإضاءة، جدران تلفزيون، كسوة جدران، زخارف كلاسيكية وحمّامات.">
+<link rel="icon" href="img/mark.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Reem+Kufi:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f172c);--ink:light-dark(#17213c,#eef0f6);--soft:light-dark(#59627a,#b4bcd0);--navy:#1b2a50;--cream:#f7f3e8;--stone:light-dark(#f7f3e8,#17213c);--brass:#dcb765;--line:light-dark(#cbc6b8,#3d4868)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:600;line-height:1.3;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,46px)}p{margin:0;max-width:60ch}img{display:block;max-width:100%}a{color:inherit}
+.band{padding:clamp(48px,8vw,96px) max(5vw,16px,calc(50vw - 620px))}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 26px;border-radius:4px;font-weight:600;text-decoration:none;border:1.5px solid currentColor}
+.btn.main{background:var(--brass);border-color:var(--brass);color:#17213c}
+header :focus-visible,footer :focus-visible{outline-color:#1b2a50!important}:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#intro{position:fixed;inset:0;z-index:20;background:var(--cream);color:#1b2a50;display:grid;place-content:center;justify-items:center;gap:18px;cursor:pointer;animation:lift .7s 2.7s cubic-bezier(.7,0,.2,1) both}
+#intro div{position:relative;width:min(46vw,210px)}#intro svg{display:block;width:100%;overflow:visible}
+#intro img{position:absolute;inset:0;width:100%;height:100%;animation:fade .4s 1.75s both}
+#intro path{fill:none;stroke:#1b2a50;stroke-width:11;stroke-dasharray:1 2;stroke-dashoffset:1.02;animation:draw .9s .1s ease-in-out forwards}
+#intro .g{stroke:#cfa45c;animation-delay:.6s}#intro .t{stroke-width:7}
+#intro .f{fill:#cfa45c;stroke:none;transform-box:fill-box;transform-origin:0 100%;animation:wing .6s 1.25s cubic-bezier(.2,.9,.3,1.2) both}
+#intro p{font:600 clamp(30px,8vw,44px)/1.4 "Reem Kufi",Tahoma,sans-serif;animation:name .7s 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fade{from{opacity:0}}
+@keyframes wing{from{opacity:0;transform:translate(-40px,40px) scale(.3)}}
+@keyframes name{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+@keyframes lift{to{transform:translateY(-101%);visibility:hidden}}
+.seen #intro,.still #intro{display:none}
+/* motion: .r waits for .in, loops run only while their block has .on, .still stops all */
+.anim:not(.still) .r:not(.in){opacity:0;transform:translateY(44px)}.anim .r{transition:opacity .8s var(--w,0s),transform .9s var(--w,0s) cubic-bezier(.2,.7,.2,1)}
+.anim:not(.still) .r.side:not(.in){transform:translateX(70px)}
+.watch:not(.on) *,.watch:not(.on)::before{animation-play-state:paused!important}
+.still *,.still *::before,.still *::after{animation:none!important;transition:none!important}
+#prog{position:fixed;inset:0 0 auto;height:4px;z-index:9;background:var(--brass);transform:scaleX(0);transform-origin:100% 0}
+#stop{position:fixed;z-index:8;bottom:14px;left:14px;width:44px;height:44px;padding:0;border:1px solid var(--brass);border-radius:50%;background:#1b2a50;cursor:pointer}#stop svg{display:block;margin:auto;width:18px;fill:#fff}#stop[hidden]{display:none}
+header{animation:drop .7s var(--d,2.9s) cubic-bezier(.2,.7,.2,1) both}.seen header{--d:0s}@keyframes drop{from{transform:translateY(-100%)}}
+.logo img{animation:swing 5s 4s ease-in-out infinite}@keyframes swing{0%,70%,100%{transform:none}78%{transform:rotate(-7deg)}86%{transform:rotate(6deg)}93%{transform:rotate(-3deg)}}
+header nav a{background:linear-gradient(#cfa45c,#cfa45c) 100% 85%/0 3px no-repeat;transition:background-size .35s}header nav a:hover,header nav a.now{background-size:100% 3px}
+.btn.main{background-image:linear-gradient(110deg,transparent 40%,#fff9 50%,transparent 60%);background-size:260% 100%;animation:sheen 4.5s linear infinite}@keyframes sheen{0%,55%{background-position:130% 0}100%{background-position:-60% 0}}
+@media(prefers-reduced-motion:reduce){#intro{display:none}}
+</style>
+<script>try{if(sessionStorage.khayalIntro)document.documentElement.classList.add('seen');sessionStorage.khayalIntro=1;if(localStorage.khayalStill)document.documentElement.classList.add('still')}catch(e){}if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim')</script>
+<div id="prog"></div>
+<div id="intro" aria-hidden="true"><div><svg viewBox="355 198 340 376">
+<path pathLength="1" d="M435 522L370 557V308L512 213L654 308V365"/><path pathLength="1" d="M654 425V557L595 524V450"/><path pathLength="1" d="M512 270A83 83 0 0 1 595 353V385"/>
+<path pathLength="1" class="t" d="M376 312L424 337"/><path pathLength="1" class="t" d="M435 390L477 412V500"/>
+<path pathLength="1" class="g" d="M429 525V353A83 83 0 0 1 512 270"/><path pathLength="1" class="g" d="M399 538V353Q399 300 440 262"/><path pathLength="1" class="g" d="M583 265Q625 300 625 353V372"/><path pathLength="1" class="g" d="M625 538V440"/>
+<path pathLength="1" class="g t" d="M648 312L512 384V487L435 527"/><path pathLength="1" class="g t" d="M435 342L512 384"/><path pathLength="1" class="g t" d="M512 487L590 527"/><path pathLength="1" class="g t" d="M480 503L597 565"/>
+<path class="f" d="M684 338C690 400 600 385 562 482C545 420 610 408 640 392C665 378 680 365 684 338Z"/></svg><img src="img/mark.png" alt=""></div><p>الخيال للديكور</p></div>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--cream);color:#1b2a50;display:flex;align-items:center;gap:4px 28px;padding:8px max(5vw,16px,calc(50vw - 620px))}
+.logo{font:600 25px/1.2 "Reem Kufi",Tahoma,sans-serif;text-decoration:none;margin-inline-end:auto;display:flex;align-items:center;gap:10px}.logo img{height:54px;width:auto}
+header nav{display:flex;gap:24px}header nav a{text-decoration:none;padding:10px 0}
+@media(max-width:640px){header nav{gap:16px;font-size:15px}.logo{font-size:19px;gap:8px}.logo img{height:46px}header nav a{white-space:nowrap}header nav .x{display:none}}
+.hero{background:var(--navy);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(20px,4vw,48px) 0}
+.hero h1{font-size:clamp(34px,5.4vw,52px)}.hero p{margin:18px 0 28px;color:#dde2ee;font-size:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero img{width:100%;height:min(76vh,640px);object-fit:cover;object-position:50% 45%;border-radius:999px 999px 0 0}
+.arch{position:relative;padding:clamp(12px,2vw,22px) clamp(12px,2vw,22px) 0;--d:2.95s}.seen .arch,.seen .hero>div{--d:.1s}
+.arch::before{content:"";position:absolute;inset:0;border:3px solid var(--brass);border-bottom:0;border-radius:999px 999px 0 0;animation:up 1.1s calc(var(--d) + .35s) cubic-bezier(.6,0,.2,1) both}
+.arch span{display:block;overflow:hidden;border-radius:999px 999px 0 0;animation:up 1.1s var(--d) cubic-bezier(.6,0,.2,1) both}
+.arch img{border-radius:0;animation:settle 2.4s var(--d) cubic-bezier(.2,.6,.2,1) both,drift 14s calc(var(--d) + 2.4s) ease-in-out infinite alternate}@keyframes drift{to{transform:scale(1.12) translateY(-2%)}}
+.arch svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}.arch path{fill:none;stroke:#fff6dc;stroke-width:5;stroke-linecap:round;stroke-dasharray:.07 1.2;stroke-dashoffset:.1;animation:run 5s calc(var(--d) + 1.5s) linear infinite both}@keyframes run{to{stroke-dashoffset:-1.1}}
+.hero h1 span{display:inline-block;animation:rise .7s calc(var(--d) + var(--i)*.11s) cubic-bezier(.2,.7,.2,1) both}
+.hero>div:first-child{--d:2.95s}.hero>div:first-child>:not(h1){animation:rise .7s var(--d) cubic-bezier(.2,.7,.2,1) both}.hero>div>p{animation-delay:calc(var(--d) + .6s)!important}.hero>div>.acts{animation-delay:calc(var(--d) + .8s)!important}
+.seen .hero>div:first-child{--d:.1s}
+@keyframes up{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}@keyframes settle{from{transform:scale(1.18)}}@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero img{height:400px}}
+</style>
+<header><a class="logo" href="#top"><img src="img/mark.png" alt="">الخيال للديكور</a><nav aria-label="أقسام الموقع"><a class="x" href="#services">خدماتنا</a><a href="#work">أعمالنا</a><a href="#contact">تواصل معنا</a></nav></header>
+<main id="top">
+<section class="band hero watch"><div><h1><span style="--i:0">ديكور</span> <span style="--i:1">داخلي</span> <span style="--i:2">للفلل</span> <span style="--i:3">والمنازل</span> <span style="--i:4">في</span> <span style="--i:5">الإمارات</span></h1>
+<p>أسقف وإضاءة مخفية، جدران تلفزيون، كسوات رخام وخشب، وزخارف جبس كلاسيكية.</p>
+<div class="acts"><a class="btn main" href="https://wa.me/971556761500">راسلنا على واتساب</a><a class="btn" href="#work">شاهد أعمالنا</a></div></div>
+<div class="arch"><span><img src="img/hall.jpg" alt="صالة واسعة بسقف ذي إضاءة مخفية وأبواب حديد مقوّسة"></span><svg aria-hidden="true"><path id="arc" pathLength="1"/></svg></div></section>
+
+<style>
+.serv{background:var(--stone)}.serv ul{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 48px}
+.serv li{border-top:1px solid var(--soft);padding:20px 0 28px}.serv h3{font-size:23px;margin-bottom:4px}.serv p{color:var(--ink)}
+</style>
+<style>
+.ribbon{background:var(--brass);color:#17213c;overflow:hidden;font:600 20px/1 "Reem Kufi",Tahoma,sans-serif}.ribbon div{display:flex;width:max-content;animation:slide 26s linear infinite}.ribbon span{padding:18px 26px;white-space:nowrap;border-inline-end:2px solid #17213c40}@keyframes slide{to{transform:translateX(50%)}}
+.ic{width:170px;height:106px;fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;overflow:visible;margin-bottom:12px;display:block}.ic .b{stroke:#c4923f;stroke-width:3.5}
+.ic *{animation:0s ease-in-out infinite both;animation-duration:8s;transform-box:fill-box}
+.glow{fill:#e8bd63;stroke:none;animation-name:glow!important}@keyframes glow{0%,2%,100%{opacity:.06}25%,93%{opacity:.6}}
+.p1{animation-name:pa!important}.p2{animation-name:pb!important}@keyframes pa{0%,0%,100%{transform:translateX(-26px);opacity:.2}14%,93%{transform:none}}@keyframes pb{0%,0%,100%{transform:translateX(26px);opacity:.2}14%,93%{transform:none}}
+.tv{fill:#1b2a50;transform-origin:50% 50%;animation-name:pop!important}@keyframes pop{0%,9%,100%{transform:scale(.75);opacity:.2}22%,93%{transform:none}}.wide{transform-origin:50% 50%;animation-name:wide!important}@keyframes wide{0%,14%,100%{transform:scaleX(0)}28%,93%{transform:none}}
+.slab{animation-name:slab!important;animation-delay:calc(var(--i)*.22s)!important}.slab:nth-child(odd){fill:#cfa45c55}@keyframes slab{0%,0%,100%{transform:translateY(-34px);opacity:.2}12%,93%{transform:none}}
+.pen{stroke-dasharray:1 2;animation-name:pen!important}@keyframes pen{0%,0%,100%{stroke-dashoffset:1.02}32%,93%{stroke-dashoffset:0}}
+.water{fill:#7fb4cf;stroke:none;animation-name:water!important}@keyframes water{0%,100%{transform:translate(-20px,30px)}45%,90%{transform:translate(20px,0)}}.fall{animation:fall 1s linear infinite!important}@keyframes fall{to{transform:translateY(20px);opacity:0}}
+.lv{animation-name:lv!important;animation-delay:calc(var(--i)*.3s)!important}@keyframes lv{0%,0%,100%{transform:translateY(28px);opacity:.2}12%,93%{transform:none}}
+</style>
+<div class="ribbon watch" aria-hidden="true"><div><span>أسقف وإضاءة</span><span>جدران تلفزيون</span><span>كسوة رخام وخشب</span><span>زخارف كلاسيكية</span><span>حمّامات</span><span>واجهات</span><span>أسقف وإضاءة</span><span>جدران تلفزيون</span><span>كسوة رخام وخشب</span><span>زخارف كلاسيكية</span><span>حمّامات</span><span>واجهات</span><span>أسقف وإضاءة</span><span>جدران تلفزيون</span><span>كسوة رخام وخشب</span><span>زخارف كلاسيكية</span><span>حمّامات</span><span>واجهات</span><span>أسقف وإضاءة</span><span>جدران تلفزيون</span><span>كسوة رخام وخشب</span><span>زخارف كلاسيكية</span><span>حمّامات</span><span>واجهات</span></div></div>
+<section class="band serv watch" id="services"><h2 class="r side">خدماتنا</h2><ul>
+<li class="r"><svg class="ic" viewBox="0 0 160 100" aria-hidden="true"><path d="M10 14H150L122 40H38Z"/><path class="b" d="M38 40H122"/><path class="glow" d="M38 40H122L148 96H12Z"/><path d="M10 14V96M150 14V96"/></svg><h3>الأسقف والإضاءة</h3><p>أسقف جبسية بإضاءة مخفية وخطوط إنارة مدمجة وفتحات تكييف مخفية.</p></li>
+<li class="r"><svg class="ic" viewBox="0 0 160 100" aria-hidden="true"><path class="p1" d="M14 10H44V78H14Z"/><path class="p2" d="M116 10H146V78H116Z"/><path class="tv" d="M54 22H106V54H54Z"/><path class="b wide" d="M30 90H130"/></svg><h3>جدران التلفزيون</h3><p>تصميم متكامل يجمع الألواح والرفوف والوحدات المعلّقة.</p></li>
+<li class="r"><svg class="ic" viewBox="0 0 160 100" aria-hidden="true"><path class="slab" style="--i:0" d="M12 10H34V92H12Z"/><path class="slab" style="--i:1" d="M40 10H62V92H40Z"/><path class="slab" style="--i:2" d="M68 10H90V92H68Z"/><path class="slab" style="--i:3" d="M96 10H118V92H96Z"/><path class="slab" style="--i:4" d="M124 10H146V92H124Z"/><path class="b" d="M6 97H154"/></svg><h3>كسوة الجدران</h3><p>رخام وخشب ومرايا وألواح بارزة للصالات والمداخل.</p></li>
+<li class="r"><svg class="ic" viewBox="0 0 160 100" aria-hidden="true"><path pathLength="1" class="pen" d="M20 24H140V94H20Z"/><path pathLength="1" class="pen b" d="M80 22C64 4 44 10 48 20C52 28 62 20 56 16M80 22C96 4 116 10 112 20C108 28 98 20 104 16"/><path pathLength="1" class="pen b" d="M80 74C60 74 52 56 64 48C74 42 82 54 72 58M80 74C100 74 108 56 96 48C86 42 78 54 88 58M80 74V36"/></svg><h3>الزخارف الكلاسيكية</h3><p>براويز وتيجان وزخارف نباتية بارزة على الجدران.</p></li>
+<li class="r"><svg class="ic" viewBox="0 0 160 100" aria-hidden="true"><clipPath id="tub"><path d="M22 50H138C138 78 122 92 100 92H60C38 92 22 78 22 50Z"/></clipPath><g clip-path="url(#tub)"><path class="water" d="M-20 60Q0 54 20 60T60 60T100 60T140 60T180 60V110H-20Z"/></g><path d="M22 50H138C138 78 122 92 100 92H60C38 92 22 78 22 50Z"/><path class="b" d="M124 50V16H104V24"/><path class="b fall" d="M104 28V36"/></svg><h3>الحمّامات</h3><p>كسوات حجرية ومغاسل مدمجة وفواصل زجاجية بإطارات سوداء.</p></li>
+<li class="r"><svg class="ic" viewBox="0 0 160 100" aria-hidden="true"><path d="M4 96H156"/><path class="lv" style="--i:0" d="M22 62H122V96H22Z"/><path class="lv" style="--i:1" d="M50 30H136V62H50Z"/><path class="lv b" style="--i:2" d="M42 24H144"/><path class="lv b" style="--i:3" d="M36 72H72V96H36ZM64 40H92V54H64Z"/></svg><h3>الواجهات والجلسات الخارجية</h3><p>تكسيات حجرية وأسقف خشبية ومصاطب مطلّة على الحديقة.</p></li>
+</ul></section>
+
+<style>
+.light{position:relative;background:#0f172c;color:#fff;overflow:hidden;height:min(92vh,820px)}
+.light img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.light::before{content:"";z-index:1;pointer-events:none;position:absolute;inset:0;background:#0a1020;opacity:0;transition:opacity 1.6s ease-out}
+.light.off::before{opacity:.86;transition-duration:.5s}
+.light div{position:absolute;z-index:2;inset:auto 0 0;padding:120px max(5vw,16px,calc(50vw - 620px)) 36px;background:linear-gradient(transparent,#0a1020e6);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.light button{font:inherit;font-weight:600;cursor:pointer}
+@media(max-width:640px){.light{height:600px}}
+.light .lz{position:absolute;inset:0;padding:0;background:none;display:block;z-index:0;animation:zoom 16s ease-in-out infinite alternate}@keyframes zoom{to{transform:scale(1.13)}}
+.light i{position:absolute;width:26px;height:26px;margin:-13px;background:radial-gradient(circle,#fff 0 8%,#ffe9b0 14%,transparent 60%);animation:star 2.4s calc(var(--i)*.37s) ease-in-out infinite both}@keyframes star{0%,100%{transform:scale(0) rotate(0)}50%{transform:scale(1.2) rotate(90deg)}}.light.off i{visibility:hidden}
+.anim #grid button span{clip-path:inset(0);transition:clip-path 1s cubic-bezier(.6,0,.2,1)}.anim:not(.still) #grid button:not(.in) span{clip-path:inset(100% 0 0 0)}.anim:not(.still) #grid button:nth-child(3n+2):not(.in) span{clip-path:inset(0 100% 0 0)}.anim:not(.still) #grid button:nth-child(3n):not(.in) span{clip-path:inset(0 0 0 100%)}
+#grid button.in img{animation:drift 9s 1s ease-in-out infinite alternate}#grid button:not(.on) img{animation-play-state:paused}
+.tabs button{transition:background .3s,color .3s,transform .2s}.tabs button:active{transform:scale(.94)}
+#grid span{display:block;overflow:hidden;margin-bottom:6px}#grid span img{margin:0}
+.btn{transition:transform .2s}.btn:active{transform:scale(.97)}
+</style>
+<section class="light watch" id="light"><div class="lz"><img src="img/majlis.jpg" alt="مجلس كلاسيكي بسقف مزخرف وثريا كريستال"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i></div><div><h2 class="r side">الإضاءة جزء من التصميم</h2><button class="btn main" id="lamp">أطفئ الإضاءة</button></div></section>
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.tabs button{font:inherit;font-size:16px;min-height:44px;padding:4px 18px;border:1px solid var(--line);border-radius:4px;background:none;color:inherit;cursor:pointer}
+.tabs [aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--brass)}
+#grid{columns:3;column-gap:16px}@media(max-width:900px){#grid{columns:2;column-gap:10px}}
+#grid button{display:block;width:100%;padding:0;margin:0 0 20px;border:0;background:none;color:inherit;font:inherit;font-size:15px;line-height:1.5;text-align:start;cursor:zoom-in;break-inside:avoid}
+#grid img{width:100%;height:auto;margin-bottom:6px}
+dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0f172c;color:#fff}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#big{width:100%;height:100%;object-fit:contain}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 16px}.bar p{flex:1;font-size:15px;line-height:1.5}
+.bar button{font:inherit;font-size:15px;min-height:44px;padding:4px 14px;border:1px solid #8d98b5;border-radius:4px;background:none;color:#fff;cursor:pointer}
+</style>
+<section class="band" id="work"><h2 class="r side">أعمالنا</h2><div class="tabs r" id="tabs" role="group" aria-label="تصفية الأعمال"></div><div id="grid"></div></section>
+
+<style>
+.contact{background:var(--navy);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:end;padding-bottom:0}
+.contact img{width:100%;height:clamp(300px,46vw,520px);object-fit:cover;border-radius:999px 999px 0 0}
+.who{padding-bottom:clamp(40px,7vw,88px)}.who p{color:#dde2ee;margin-top:18px}.who h3{font-size:27px}
+.num{display:block;font:600 clamp(28px,5vw,42px)/1.4 "IBM Plex Sans Arabic",Tahoma,sans-serif;color:var(--brass);text-decoration:none;margin:8px 0 22px;white-space:nowrap}
+@media(max-width:640px){.contact{grid-template-columns:1fr}.who{padding-bottom:0}}
+footer{background:var(--cream);color:#1b2a50;align-items:center;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;padding:22px max(5vw,16px,calc(50vw - 620px));font-size:15px}footer a{padding:8px 0}footer img{height:170px;width:auto;animation:float 4s ease-in-out infinite alternate}@keyframes float{from{transform:translateY(5px)}to{transform:translateY(-7px)}}
+.num bdi span{display:inline-block;white-space:pre;transition:transform .6s calc(var(--i)*.05s) cubic-bezier(.2,.8,.3,1.3),opacity .3s calc(var(--i)*.05s)}.anim:not(.still) .num:not(.in) span{transform:translateY(-60px) rotate(-20deg);opacity:0}
+.rise2{overflow:hidden;border-radius:999px 999px 0 0;transition:clip-path 1.3s cubic-bezier(.6,0,.2,1);clip-path:inset(0)}.anim:not(.still) .rise2:not(.in){clip-path:inset(80% 0 0 0)}.contact .rise2 img{border-radius:0;animation:drift 12s ease-in-out infinite alternate}
+</style>
+<section class="band contact watch" id="contact"><div class="who"><h2 class="r side">تواصل معنا</h2>
+<p class="r">مدير الشركة</p><h3 class="r side">سامي الرشيدي</h3>
+<a class="num" id="num" href="tel:+971556761500" aria-label="+971 55 676 1500"><bdi dir="ltr">+971 55 676 1500</bdi></a>
+<div class="acts r"><a class="btn main" href="https://wa.me/971556761500">واتساب</a><a class="btn" href="tel:+971556761500">اتصال</a><a class="btn" href="https://www.instagram.com/alkhayaldecor">إنستجرام</a></div></div>
+<div class="rise2" id="rise2"><img src="img/villa.jpg" alt="واجهة فيلا بتكسية حجرية وزجاج مرتفع"></div></section>
+</main>
+<footer class="watch"><img src="img/logo.png" alt="لوجو الخيال للديكور والتصميم الداخلي"><span>الخيال للديكور، الإمارات العربية المتحدة</span><a href="https://www.instagram.com/alkhayaldecor"><bdi dir="ltr">@alkhayaldecor</bdi></a></footer>
+<button id="stop"></button>
+
+<dialog id="box" aria-label="عرض الصورة"><img id="big" alt=""><div class="bar"><button id="prev">السابق</button><p id="cap"></p><button id="next">التالي</button><button id="close">إغلاق</button></div></dialog>
+<script>
+{
+const W=[
+['hall','صالات','صالة بأبواب مقوّسة وإضاءة مخفية',1200,1500],
+['majlis','كلاسيك','مجلس كلاسيكي بسقف مزخرف وثريا كريستال',1072,1340],
+['double','صالات','صالة بارتفاع طابقين وجدار تلفزيون',1125,1500],
+['bath3','حمّامات','مغسلة مزدوجة مدمجة ومرايا بإطار أسود',1125,1500],
+['villa','واجهات','واجهة حجرية وجلسة على الحديقة',1125,1500],
+['villa2','واجهات','فيلا بواجهة زجاجية منحنية وسور',746,746],
+['bedroom','غرف نوم','غرفة نوم بخطوط إنارة ووحدة معلّقة',1200,900],
+['classic2','كلاسيك','جدار كلاسيكي مع كونسول مزخرف',768,768],
+['modern','صالات','تصميم ثلاثي الأبعاد لصالة عصرية',1080,853],
+['void','صالات','ثريا معلّقة وستائر بكامل الارتفاع',1125,1500],
+['bath2','حمّامات','حوض مستقل أمام النافذة',1200,900],
+['villa3','واجهات','فيلا بنوافذ مقوّسة وبوابة مزخرفة',1080,810],
+['classic1','كلاسيك','براويز وتيجان بارزة',766,766],
+['bath1','حمّامات','فواصل زجاجية بإطارات سوداء',1200,900],
+['classic3','كلاسيك','جدار تلفزيون بزخارف نباتية',768,768]];
+const $=i=>document.getElementById(i),cats=['الكل',...new Set(W.map(w=>w[1]))];
+let list=W,at=0;
+const root=document.documentElement;
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{threshold:.12});
+const live=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)));
+$('num').firstChild.innerHTML=[...'+971 55 676 1500'].map((c,i)=>`<span style="--i:${i}">${c}</span>`).join('');
+document.querySelectorAll('.serv li').forEach((e,i)=>e.style.setProperty('--w',i%3*.12+'s'));
+document.querySelectorAll('.r,#num,#rise2').forEach(e=>seen.observe(e));
+document.querySelectorAll('.watch').forEach(e=>live.observe(e));
+const arc=new ResizeObserver(()=>{const b=$('arc').ownerSVGElement.parentNode,w=b.clientWidth-3,h=b.clientHeight,q=w/2;$('arc').setAttribute('d',`M1.5 ${h}V${q+1.5}A${q} ${q} 0 0 1 ${w+1.5} ${q+1.5}V${h}`)});arc.observe($('arc').ownerSVGElement.parentNode);
+const B=[[350,378],[420,365],[480,380],[295,450],[555,465],[430,470],[383,520],[500,540]];
+const stars=new ResizeObserver(()=>{const w=$('light').clientWidth,h=$('light').clientHeight,k=Math.max(w/1072,h/1340);$('light').querySelectorAll('i').forEach((e,i)=>{e.style.left=B[i][0]*k+(w-1072*k)*.5+'px';e.style.top=B[i][1]*k+(h-1340*k)*.35+'px'})});stars.observe($('light'));
+const nav=[...document.querySelectorAll('header nav a')];
+const roll=()=>{$('prog').style.transform=`scaleX(${scrollY/Math.max(1,root.scrollHeight-innerHeight)})`;let c;for(const a of nav)if(document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.5)c=a;nav.forEach(a=>a.classList.toggle('now',a===c))};
+addEventListener('scroll',roll,{passive:true});roll();
+const word=()=>{const f=root.classList.contains('still');$('stop').ariaLabel=$('stop').title=f?'تشغيل الحركة':'إيقاف الحركة';$('stop').innerHTML=`<svg viewBox="0 0 18 18"><path d="${f?'M4 2L16 9L4 16Z':'M3 2H7V16H3ZM11 2H15V16H11Z'}"/></svg>`};word();
+if(!root.classList.contains('anim'))$('stop').hidden=true;
+$('stop').onclick=()=>{const on=root.classList.toggle('still');root.classList.add('seen');word();try{on?localStorage.khayalStill=1:localStorage.removeItem('khayalStill')}catch(e){}};
+const draw=c=>{
+ list=c==='الكل'?W:W.filter(w=>w[1]===c);
+ $('tabs').innerHTML=cats.map(k=>`<button aria-pressed="${k===c}">${k}</button>`).join('');
+ $('grid').innerHTML=list.map((w,i)=>`<button data-i="${i}"><span><img src="img/${w[0]}.jpg" width="${w[3]}" height="${w[4]}" alt=""></span>${w[2]}</button>`).join('');
+ [...$('grid').children].forEach(b=>{seen.observe(b);live.observe(b)});
+};
+const show=(i,dir=1)=>{at=(i+list.length)%list.length;const d=dir<0?-1:1;$('big').src=`img/${list[at][0]}.jpg`;$('big').alt=$('cap').textContent=list[at][2];if(root.matches('.anim:not(.still)'))$('big').animate([{opacity:0,transform:`translateX(${-60*d}px) scale(.94)`},{opacity:1,transform:'none'}],{duration:420,easing:'cubic-bezier(.2,.7,.2,1)'})};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){const c=b.textContent;draw(c);$('tabs').children[cats.indexOf(c)].focus()}};
+$('grid').onclick=e=>{const b=e.target.closest('button');if(b){show(+b.dataset.i);$('box').showModal()}};
+$('prev').onclick=()=>show(at-1,-1);$('next').onclick=()=>show(at+1);$('close').onclick=()=>$('box').close();
+$('box').onkeydown=e=>{if(e.key==='ArrowLeft')show(at+1);if(e.key==='ArrowRight')show(at-1,-1)};
+draw('الكل');
+const L=$('light'),lamp=on=>{L.classList.toggle('off',!on);$('lamp').textContent=on?'أطفئ الإضاءة':'شغّل الإضاءة'};
+$('lamp').onclick=()=>{io.disconnect();lamp(L.classList.contains('off'))};
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();setTimeout(()=>lamp(true),500)}},{threshold:.35});
+if(root.matches('.anim:not(.still)')){lamp(false);io.observe(L)}
+$('intro').onclick=()=>document.documentElement.classList.add('seen');
+}
+</script></body></html>
